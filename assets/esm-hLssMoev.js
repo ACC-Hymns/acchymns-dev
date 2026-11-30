@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-62MwyyyV.js","assets/index-Cnlsmxl-.js","assets/vue.runtime.esm-bundler-jxyBBofA.js","assets/index-C8CeoJCG.css"])))=>i.map(i=>d[i]);
-import{et as e,it as t}from"./index-Cnlsmxl-.js";var n=`/acchymns-dev/assets/share-outline.svg`,r=t(`Share`,{web:()=>e(()=>import(`./web-62MwyyyV.js`).then(e=>new e.ShareWeb),__vite__mapDeps([0,1,2,3]))});export{n,r as t};
