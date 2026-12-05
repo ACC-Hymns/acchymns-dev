@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-DBCcKLtT.js","assets/index-DnsSb9Yq.js","assets/vue.runtime.esm-bundler-jxyBBofA.js","assets/index-C8CeoJCG.css"])))=>i.map(i=>d[i]);
+import{et as e,st as t}from"./index-DnsSb9Yq.js";var n=t(`Toast`,{web:()=>e(()=>import(`./web-DBCcKLtT.js`).then(e=>new e.ToastWeb),__vite__mapDeps([0,1,2,3]))});export{n as t};
