@@ -1,0 +1,1 @@
+import{C as e,N as t,f as n,h as r,u as i,v as a,y as o}from"./vue.runtime.esm-bundler-D75SeeNj.js";import{d as s}from"./index-DpA_RN1O.js";e();var c=o({__name:`404View`,setup(e){return(e,o)=>(t(),r(i,null,[o[0]||=n(`div`,null,[n(`h1`,{class:`pagetitle`},`Unknown Route`)],-1),a(s,{current_page:`404`})],64))}});export{c as default};
